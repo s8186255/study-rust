@@ -1,0 +1,12 @@
+{'user': 'u-001', 'dept': 'production', 'tool': 'query_quality_records', 'decision': 'allow', 'risk': '低'}
+{'user': 'u-001', 'tool': 'query_quality_records', 'decision': 'deny', 'reason': '数据隔离：跨部门敏感数据'}
+{'user': 'u-001', 'dept': 'production', 'tool': 'adjust_material_stock', 'decision': 'deny', 'reason': 'RBAC 拒绝：角色无此工具权限'}
+{'user': 'u-201', 'dept': 'sales', 'tool': 'query_quality_records', 'decision': 'allow', 'risk': '低'}
+{'user': 'u-001', 'dept': 'production', 'tool': 'query_quality_records', 'decision': 'allow', 'risk': '低'}
+{'user': 'u-001', 'tool': 'query_quality_records', 'decision': 'deny', 'reason': '数据隔离：跨部门敏感数据'}
+{'user': 'u-001', 'dept': 'production', 'tool': 'adjust_material_stock', 'decision': 'deny', 'reason': 'RBAC 拒绝：角色无此工具权限'}
+{'user': 'u-201', 'dept': 'sales', 'tool': 'query_quality_records', 'decision': 'allow', 'risk': '低'}
+{'user': 'u-001', 'dept': 'production', 'tool': 'query_quality_records', 'decision': 'allow', 'risk': '低'}
+{'user': 'u-001', 'tool': 'query_quality_records', 'decision': 'deny', 'reason': '数据隔离：跨部门敏感数据'}
+{'user': 'u-001', 'dept': 'production', 'tool': 'adjust_material_stock', 'decision': 'deny', 'reason': 'RBAC 拒绝：角色无此工具权限'}
+{'user': 'u-201', 'dept': 'sales', 'tool': 'query_quality_records', 'decision': 'allow', 'risk': '低'}

@@ -1,0 +1,2 @@
+{'user': 'u-001', 'dept': 'production', 'tool': 'query_production_orders', 'decision': 'allow', 'risk': '低'}
+{'user': 'u-001', 'dept': 'production', 'tool': 'query_production_orders', 'decision': 'allow', 'risk': '低'}
