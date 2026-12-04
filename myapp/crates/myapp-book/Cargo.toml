@@ -1,0 +1,11 @@
+[package]
+name = "myapp-book"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+axum.workspace = true
+myapp-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sqlx.workspace = true
