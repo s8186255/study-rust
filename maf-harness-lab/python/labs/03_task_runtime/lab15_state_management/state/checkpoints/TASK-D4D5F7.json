@@ -1,0 +1,59 @@
+{
+  "task_id": "TASK-D4D5F7",
+  "goal": "分析订单延期",
+  "status": "Running",
+  "constraints": [
+    "结论引用数据"
+  ],
+  "steps": [
+    {
+      "name": "查询生产订单",
+      "status": "done",
+      "result": [
+        {
+          "order_id": "PO-2026-1001",
+          "product": "减速机A",
+          "qty": 120,
+          "due": "2026-10-15",
+          "status": "delayed",
+          "delay_days": 6
+        },
+        {
+          "order_id": "PO-2026-1002",
+          "product": "减速机A",
+          "qty": 80,
+          "due": "2026-10-20",
+          "status": "on_track",
+          "delay_days": 0
+        },
+        {
+          "order_id": "PO-2026-1003",
+          "product": "齿轮箱B",
+          "qty": 200,
+          "due": "2026-10-18",
+          "status": "delayed",
+          "delay_days": 9
+        }
+      ]
+    },
+    {
+      "name": "识别延期单",
+      "status": "done",
+      "result": [
+        "PO-2026-1001",
+        "PO-2026-1003"
+      ]
+    },
+    {
+      "name": "综合分析",
+      "status": "pending",
+      "result": null
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "RUN-001",
+      "note": ""
+    }
+  ]
+}

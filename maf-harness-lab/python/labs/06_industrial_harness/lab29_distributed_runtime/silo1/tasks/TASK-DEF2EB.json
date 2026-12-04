@@ -1,0 +1,19 @@
+{
+  "task_id": "TASK-DEF2EB",
+  "goal": "分布式任务",
+  "status": "Queued",
+  "constraints": [],
+  "steps": [
+    {
+      "name": "查询生产订单",
+      "status": "pending",
+      "result": null
+    },
+    {
+      "name": "查询物料库存",
+      "status": "pending",
+      "result": null
+    }
+  ],
+  "runs": []
+}

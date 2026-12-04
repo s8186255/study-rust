@@ -1,0 +1,54 @@
+{
+  "task_id": "TASK-F7B9E9",
+  "goal": "分布式任务",
+  "status": "Completed",
+  "constraints": [],
+  "steps": [
+    {
+      "name": "查询生产订单",
+      "status": "done",
+      "result": [
+        {
+          "order_id": "PO-2026-1001",
+          "product": "减速机A",
+          "qty": 120,
+          "due": "2026-10-15",
+          "status": "delayed",
+          "delay_days": 6
+        },
+        {
+          "order_id": "PO-2026-1002",
+          "product": "减速机A",
+          "qty": 80,
+          "due": "2026-10-20",
+          "status": "on_track",
+          "delay_days": 0
+        },
+        {
+          "order_id": "PO-2026-1003",
+          "product": "齿轮箱B",
+          "qty": 200,
+          "due": "2026-10-18",
+          "status": "delayed",
+          "delay_days": 9
+        }
+      ]
+    },
+    {
+      "name": "查询物料库存",
+      "status": "done",
+      "result": {
+        "齿轮毛坯": 40,
+        "轴承6205": 15,
+        "密封圈": 500,
+        "箱体铸件": 8
+      }
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "RUN-001",
+      "note": ""
+    }
+  ]
+}

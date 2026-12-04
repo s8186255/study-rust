@@ -1,0 +1,23 @@
+{
+  "task": {
+    "TASK-5BA047": {
+      "tool_executions": [
+        {
+          "id": "te-1",
+          "tool": "query_production_orders",
+          "status": "success",
+          "idempotency_key": "k1"
+        },
+        {
+          "id": "te-2",
+          "tool": "identify_delayed",
+          "status": "success",
+          "idempotency_key": "k2"
+        }
+      ]
+    }
+  },
+  "long_term": {},
+  "semantic": [],
+  "relational": {}
+}
