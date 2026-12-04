@@ -32,7 +32,10 @@ migrations/               SQLx SQLite 迁移
 
 ```bash
 # 前端依赖
-cd frontend && npm install && cd ..
+cd frontend 
+pnpm approve-builds
+pnpm install 
+cd ..
 
 # 开发（推荐）：server 启动时默认拉起 esbuild watch
 cargo run -p myapp-server

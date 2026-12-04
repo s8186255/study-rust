@@ -1,0 +1,5 @@
+# pnpm 10+ ignores dependency build scripts unless listed here (or via pnpm approve-builds).
+allowBuilds:
+  "@astryxdesign/cli": true
+  "@astryxdesign/core": true
+  esbuild: true
