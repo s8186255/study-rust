@@ -1,0 +1,64 @@
+{
+  "task_id": "TASK-CAPSTONE",
+  "agent_id": "factory-harness",
+  "metrics": {
+    "model_calls": 0,
+    "tool_calls": 4,
+    "tool_success_rate": 1.0,
+    "tokens_total": 0,
+    "total_ms": 66630.0,
+    "model_ms": 0,
+    "tool_ms": 66630.1,
+    "errors": 0
+  },
+  "spans": [
+    {
+      "name": "tool_call#1:query_production_orders",
+      "kind": "tool",
+      "attrs": {
+        "ok": true,
+        "duration_ms": 0.1,
+        "code": "OK"
+      },
+      "duration_ms": 16657.7,
+      "error": null,
+      "children": []
+    },
+    {
+      "name": "tool_call#2:query_material_stock",
+      "kind": "tool",
+      "attrs": {
+        "ok": true,
+        "duration_ms": 0.0,
+        "code": "OK"
+      },
+      "duration_ms": 16657.5,
+      "error": null,
+      "children": []
+    },
+    {
+      "name": "tool_call#3:query_equipment_faults",
+      "kind": "tool",
+      "attrs": {
+        "ok": true,
+        "duration_ms": 0.0,
+        "code": "OK"
+      },
+      "duration_ms": 16657.5,
+      "error": null,
+      "children": []
+    },
+    {
+      "name": "tool_call#4:query_quality_records",
+      "kind": "tool",
+      "attrs": {
+        "ok": true,
+        "duration_ms": 0.0,
+        "code": "OK"
+      },
+      "duration_ms": 16657.5,
+      "error": null,
+      "children": []
+    }
+  ]
+}

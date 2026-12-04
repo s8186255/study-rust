@@ -1,0 +1,15 @@
+[project]
+name = "maf-harness-lab-python"
+version = "0.1.0"
+description = "MAF Agent Harness Engineering Lab（Python 版）：7 Modules / 30 Labs，CLI 实验集"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agent-framework-core",
+    "agent-framework-openai",
+    "agent-framework-orchestrations",
+    "tenacity>=9.0.0",
+]
+
+[tool.uv]
+package = false
